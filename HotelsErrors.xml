@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file intentionally contains multiple errors as required by the assignment -->
+<Hotel> <!-- Error (1): root element should be Hotels -->
+  <Hotel Code="WSTN1" Rating="4.2">
+    <!-- Error (5): Two Name elements -->
+    <Name>Westin</Name>
+    <Name>Westin Tempe</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address>
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+      <NearestAirport>Sky Harbor</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <!-- Error (2): Missing required attribute Code -->
+  <Hotel Rating="4.3">
+    <Name>Hyatt Regency Phoenix</Name>
+    <Phone>602-252-1234</Phone>
+    <Address>
+      <Number>122</Number>
+      <Street>N 2nd St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+      <NearestAirport>Sky Harbor</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <!-- Error (3): Missing Phone element for this hotel -->
+  <Hotel Code="SHER1">
+    <Name>Sheraton Phoenix Downtown</Name>
+    <Address>
+      <Number>340</Number>
+      <Street>N 3rd St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+      <NearestAirport>Sky Harbor</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <!-- Error (4): Address element missing closing tag -->
+  <Hotel Code="HILP1" Rating="4.1">
+    <Name>Hilton Phoenix Resort at the Peak</Name>
+    <Phone>602-997-2626</Phone>
+    <Address>
+      <Number>7677</Number>
+      <Street>N 16th St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85020</Zip>
+      <NearestAirport>Sky Harbor</NearestAirport>
+    <!-- Missing </Address> closing tag on purpose -->
+  </Hotel>
+</Hotel>
